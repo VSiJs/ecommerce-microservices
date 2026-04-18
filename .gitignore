@@ -1,0 +1,20 @@
+# JetBrains IDEs (WebStorm, IntelliJ, etc.)
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Node modules (Frontend)
+node_modules/
+dist/
+.next/
+
+# Java (Backend)
+target/
+*.class
+.gradle/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
